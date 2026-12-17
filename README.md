@@ -42,15 +42,6 @@ CricketVerse brings historical archives, geographical visualization and cricket 
 - **Saved Items:** Revisit saved content.
 - **Live Cricket:** Follow live cricket information powered by SportScore.
 
-## ☁️ Cloud Deployment
-
-The frontend uses Cloudflare Workers with OpenNext and Wrangler. Deployment configuration includes the Cloudflare adapter, Node.js compatibility and custom domain integration.
-
-**Production URL:** https://cricketverse.nishsecuritylabs.in/
-
-## 🔐 Security
-
-Recommended practices include secure secret management, HTTPS, dependency monitoring, input validation and appropriate access controls. Please report suspected security vulnerabilities privately to the repository maintainer rather than disclosing sensitive details publicly.
 
 ## 🗺️ Proposed Roadmap
 
@@ -74,13 +65,6 @@ Live cricket information is powered by [SportScore](https://sportscore.com/).
 
 Third-party data, trademarks, logos and assets remain subject to their respective owners' rights and licensing terms. CricketVerse is an independent project and is not officially affiliated with the ICC, BCCI or other cricket governing bodies.
 
-## 🤝 Contributions
-
-Suggestions, feature requests and bug reports are welcome through GitHub Issues, where available.
-
-## 📜 License
-
-No specific source-code license is asserted in this README. Refer to the repository owner's applicable licensing terms. Third-party datasets and assets may have separate licensing conditions.
 
 ## 👨‍💻 Developer
 
